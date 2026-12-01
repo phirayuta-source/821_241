@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียน - กิจการดูแลผู้สูงอายุหรือผู้มีภาวะพึ่งพิง</title>
+</head>
+<body>
+
+    <h1>กิจการดูแลผู้สูงอายุหรือผู้มีภาวะพึ่งพิง</h1>
+    <p>กรมสนับสนุนบริการสุขภาพ</p>
+
+    <form>
+        <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+
+            <p>
+                <label for="prefix">คำนำหน้า *</label><br>
+                <select id="prefix" name="prefix">
+                    <option value="">-- เลือก --</option>
+                    <option value="นาย">นาย</option>
+                    <option value="นาง">นาง</option>
+                    <option value="นางสาว">นางสาว</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="name">ชื่อ (ไทย) *</label><br>
+                <input type="text" id="name" name="name">
+            </p>
+
+            <p>
+                <label for="surname">นามสกุล (ไทย) *</label><br>
+                <input type="text" id="surname" name="surname">
+            </p>
+
+            <p>
+                <label for="id_card">เลขบัตรประจำตัวประชาชน *</label><br>
+                <input type="text" id="id_card" name="id_card" maxlength="13">
+            </p>
+
+            <p>
+                <label for="province">จังหวัด *</label><br>
+                <select id="province" name="province">
+                    <option value="">-- เลือกจังหวัด --</option>
+                    <option value="กรุงเทพมหานคร">กรุงเทพมหานคร</option>
+                    <option value="นครปฐม">นครปฐม</option>
+                    <option value="นนทบุรี">นนทบุรี</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="phone">โทรศัพท์ *</label><br>
+                <input type="tel" id="phone" name="phone">
+            </p>
+
+            <p>
+                <label for="email">อีเมล (E-mail) *</label><br>
+                <input type="email" id="email" name="email">
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>บัญชีผู้ใช้งาน</legend>
+
+            <p>
+                <label for="username">ชื่อผู้ใช้งาน (Username) *</label><br>
+                <input type="text" id="username" name="username" maxlength="20">
+            </p>
+
+            <p>
+                <label for="password">รหัสผ่าน (Password) *</label><br>
+                <input type="password" id="password" name="password">
+            </p>
+
+            <p>
+                <label for="confirm_password">ยืนยันรหัสผ่าน *</label><br>
+                <input type="password" id="confirm_password" name="confirm_password">
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>ความยินยอมข้อมูลส่วนบุคคล (PDPA)</legend>
+
+            <p>
+                <input type="checkbox" id="pdpa" name="pdpa">
+                <label for="pdpa">ยินยอมให้มีการเก็บรวบรวม ใช้ และเปิดเผยข้อมูลส่วนบุคคลตามวัตถุประสงค์ที่ระบุ</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">ลงทะเบียน</button>
+        </p>
+    </form>
+
+</body>
+</html>
